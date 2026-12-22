@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef7f4;
+  --color-brand-100: #d5ebe4;
+  --color-brand-200: #acd7cb;
+  --color-brand-300: #7bbbac;
+  --color-brand-400: #4f9d8b;
+  --color-brand-500: #2f8170;
+  --color-brand-600: #206756;
+  --color-brand-700: #1b5346;
+  --color-brand-800: #17423a;
+  --color-brand-900: #123530;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+.prose-article h1,
+.prose-article h2,
+.prose-article h3 {
+  font-family: var(--font-serif);
+  color: var(--color-slate-900);
+  line-height: 1.2;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+.prose-article h1 { font-size: 2rem; }
+.prose-article h2 { font-size: 1.5rem; }
+.prose-article h3 { font-size: 1.25rem; }
+.prose-article p { margin: 1rem 0; line-height: 1.75; color: var(--color-slate-700); }
+.prose-article ul { list-style: disc; margin: 1rem 0 1rem 1.5rem; line-height: 1.75; color: var(--color-slate-700); }
+.prose-article ol { list-style: decimal; margin: 1rem 0 1rem 1.5rem; line-height: 1.75; color: var(--color-slate-700); }
+.prose-article a { color: var(--color-brand-700); text-decoration: underline; text-underline-offset: 3px; }
+.prose-article blockquote { border-left: 4px solid var(--color-brand-300); padding-left: 1rem; color: var(--color-slate-600); font-style: italic; }
+.prose-article code { background: var(--color-slate-100); padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.9em; }
+.prose-article pre { background: var(--color-slate-900); color: var(--color-slate-100); padding: 1rem; border-radius: 0.5rem; overflow-x: auto; }
+.prose-article pre code { background: transparent; padding: 0; }
