@@ -4,6 +4,16 @@ A standalone guided reflection app inspired by Peter Drucker’s essay “Managi
 
 The five-part structure and prompts are original interpretations of Drucker’s ideas. The essay leaves room for different ways to organize these questions; this app is a reflection aid, not a diagnostic or an official framework. It does not reproduce essay text.
 
+## Preview
+
+### Guided inventory
+
+![Guided personal inventory screen](public/screenshots/inventory-guide.png)
+
+### Reflection summary
+
+![Reflection summary screen](public/screenshots/reflection-summary.png)
+
 ## Run locally
 
 ```sh
